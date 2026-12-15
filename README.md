@@ -1,6 +1,6 @@
 **KKEdit Source Code Editor.**<br>
 !!!PLEASE NOTE!!!
-This project has now been superseded by a QT5 version KKEditQT available here:<br>
+This project has now been superseded by a QT version KKEditQT available here:<br>
 [Full details and screenshots:](https://github.com/KeithDHedger/KKEditQT)<br>
 Please use the QT version which is still under active development and has almost all the features of this project.<br>
 This project is now in maintenance mode only and I will not be accepting suggestions etc, only bugs.<br>
